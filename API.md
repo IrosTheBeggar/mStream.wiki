@@ -1,6 +1,3 @@
-
-## API
-
 mStream uses a JSON based API for all calls.
 
 API Calls
